@@ -39,4 +39,4 @@ AOSP Forge є вільним програмним забезпеченням п�
 ## 6. Контакти
 
 - Email: [cybercraftstudiopro@gmail.com](mailto:cybercraftstudiopro@gmail.com)
-- GitHub: [CyberCraft Studio](https://github.com/MrmaderatorYT)
+- GitHub: [AOSP Forge](https://github.com/MrmaderatorYT/AOSP-Forge)
